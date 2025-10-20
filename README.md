@@ -14,7 +14,7 @@ Este proyecto es una aplicación web backend construida en Python que funciona c
 
   3. Consolidación de Deuda: Verifica si el cliente es elegible para ofertas de consolidación del banco y calcula los beneficios.
 
-- Generación de Informes con IA: Utiliza un modelo de lenguaje avanzado (Gemini) para generar un informe explicativo en lenguaje natural, haciendo las recomendaciones financieras accesibles y claras para el cliente.
+- Generación de Informes con IA: Utiliza un modelo de lenguaje avanzado (Azure) para generar un informe explicativo en lenguaje natural, haciendo las recomendaciones financieras accesibles y claras para el cliente. El informe se genera en formato html en la raiz del proyecto
 
 - API RESTful: Expone un endpoint simple para solicitar el análisis de un cliente específico.
 
